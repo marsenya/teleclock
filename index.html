@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TeleClock — реконструкции телевизионных часов</title>
+<meta name="description" content="Сборник фанатских реконструкций часов телеканалов.">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Unbounded:wght@500;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>#loader{display:none}</style></noscript>
+</head>
+<body class="loading">
+<div id="loader" role="status" aria-label="Загрузка сайта">
+  <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="box">
+    <b>TeleClock</b>
+    <p>Настраиваем эфир… <span id="pct">0</span>%</p>
+    <div class="track"><div id="fill"></div></div>
+  </div>
+</div>
+
+<header>
+  <div>
+    <h1>TeleClock</h1>
+    <p>Реконструкции часов телеканалов. Выберите канал — и вы перейдёте к его часам.</p>
+  </div>
+  <time id="now" aria-label="Ваше текущее время">00:00:00</time>
+</header>
+
+<main>
+  <nav aria-label="Часы телеканалов">
+    <a href="https://marsenya.github.io/mir-clock-winter"><b>Мир</b><span>Зимние часы, с 2026 года</span></a>
+    <a href="https://marsenya.github.io/dom-clock"><b>Домашний</b><span>с 2026 года</span><small>Заказал: @grillowz023</small></a>
+    <a href="https://marsenya.github.io/tvrain-clock"><b>Дождь*</b><span>TVRain, с 2025 года</span><small>* иноагент, нежелательная организация</small></a>
+    <a href="https://marsenya.github.io/1tv-clock"><b>Первый канал</b><span>с 2011 года</span></a>
+    <a href="https://marsenya.github.io/che-clock"><b>Че!</b><span>с 2020 года</span></a>
+    <a href="https://marsenya.github.io/rtr-clock"><b>Россия 1</b><span>2003–2016</span></a>
+    <a href="https://marsenya.github.io/tvs-clock"><b>ТВС</b><span>2002–2003</span></a>
+    <a href="https://marsenya.github.io/ren-clock_2007-2009"><b>Рен ТВ</b><span>2007–2009</span></a>
+  </nav>
+</main>
+
+<footer>
+  <p>Все часы на этом сайте — фанатская некоммерческая реконструкция. Проект не связан с телеканалами и их правообладателями.</p>
+  <p>Мой основной сайт: <a href="https://marsenya.github.io">marsenya.github.io</a></p>
+  <p class="legal">* Телеканал «Дождь» (TVRain) признан в России СМИ, выполняющим функции иностранного агента. Организации SIA TV Rain и TVR Studios B.V. признаны нежелательными на территории РФ.</p>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
